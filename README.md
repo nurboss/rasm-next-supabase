@@ -34,6 +34,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# RASM
-# RASM
+
+# Supabase Configuration
+NEXT_PUBLIC_SUPABASE_URL=https://lqymtwpocyrsctupcwwo.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY=sb_publishable_tsc-8NdzrleicQB5uf3uqA_LJt-c1cQ
+
+# rasm@sifat.com
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxxeW10d3BvY3lyc2N0dXBjd3dvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ2ODgzNTcsImV4cCI6MjA5MDI2NDM1N30.0bCg-pMY_EYIqbo-TFxFqMm9jsaVJZY_MSmqg1_vyNc
+
+# Admin Authentication
+ADMIN_PASSWORD=MySecurePass123!@
+ADMIN_TOKEN=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6
 # rasm-next-supabase
